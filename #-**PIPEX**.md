@@ -1,5 +1,3 @@
-# **PIPEX**
-
 This project is about understanding what processes and pipes are and how they work and this documentation should give you the basics and help you start the project.
 
 1. [*The assignment.*](#the-assignment)
